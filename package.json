@@ -1,0 +1,35 @@
+{
+  "name": "vibecoder-skill",
+  "version": "1.0.0",
+  "description": "Kickoff skill for Claude Code: runs discovery, proposes a stack, scaffolds living docs, and writes a tailored CLAUDE.md before coding begins.",
+  "bin": {
+    "vibecoder-skill": "bin/cli.js"
+  },
+  "files": [
+    "SKILL.md",
+    "references",
+    "bin"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-skill",
+    "agent-skills",
+    "ai-coding",
+    "scaffolding",
+    "documentation"
+  ],
+  "author": "Anton Pavlov <toni.pavlov38@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remdee13/vibecoder-skill.git"
+  },
+  "homepage": "https://github.com/remdee13/vibecoder-skill#readme",
+  "bugs": {
+    "url": "https://github.com/remdee13/vibecoder-skill/issues"
+  }
+}
