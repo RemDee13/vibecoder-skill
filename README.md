@@ -8,6 +8,7 @@ Discovery, stack selection, living docs, and a tailored `CLAUDE.md`, all before 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![npm](https://img.shields.io/npm/v/vibecoder-skill.svg)](https://www.npmjs.com/package/vibecoder-skill)
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-d97757.svg)](https://code.claude.com/docs/en/skills)
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/remdee13)
 
 </div>
 
